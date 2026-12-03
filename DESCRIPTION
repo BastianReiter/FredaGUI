@@ -36,4 +36,4 @@ Depends:
 LazyData: true
 Remotes: 
     github::BastianReiter/Freda
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
