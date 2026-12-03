@@ -15,7 +15,6 @@
 #' @author Bastian Reiter
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Widget.RefinementReport <- function(#--- Arguments for app itself ---
-                                    Module = "CCP",
                                     RefinementReport = NULL,
                                     #--- Arguments for app wrapper ---
                                     EndProcessWhenClosingApp = TRUE,
@@ -25,15 +24,13 @@ Widget.RefinementReport <- function(#--- Arguments for app itself ---
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 {
   # --- For Testing Purposes ---
-  # Module <- "CCP"
   # RefinementReport <- RefinementReport
   # EndProcessWhenClosingApp <- TRUE
   # RunAutonomously <- FALSE
   # RunInViewer <- FALSE
 
   # --- Argument Validation ---
-  assert_that(is.string(Module),
-              is.flag(EndProcessWhenClosingApp),
+  assert_that(is.flag(EndProcessWhenClosingApp),
               is.flag(RunAutonomously),
               is.flag(RunInViewer))
 

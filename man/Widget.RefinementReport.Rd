@@ -5,7 +5,6 @@
 \title{Widget.RefinementReport}
 \usage{
 Widget.RefinementReport(
-  Module = "CCP",
   RefinementReport = NULL,
   EndProcessWhenClosingApp = TRUE,
   RunAutonomously = FALSE,
